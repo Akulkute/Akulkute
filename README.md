@@ -23,8 +23,10 @@ I ship real-world prototypes end-to-end — from bare-metal C firmware and RTOS-
 
 ## 🛠️ Technical Skills
 
-**Microcontrollers & Hardware Tools**
+**Microcontrollers**
 STM32 (ARM Cortex-M4) • ESP32 • ESP-01 • Raspberry Pi • Teensy 4.1
+
+**Hardware Tools**
 KiCad PCB • LTSpice • Proteus • Ansys • STM32 CubeIDE • Onshape 3D CAD
 
 **Firmware & Programming**
